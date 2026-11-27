@@ -1,6 +1,4 @@
-اضغطي **Copy** على المربع، والصقي النص كامل في [README البروفايل](https://github.com/shahdfarraj/shahdfarraj/blob/main/README.md).
 
-```markdown
 # Hi, I'm Shahd Farraj
 
 I'm a fourth-year student at Birzeit University interested in applied AI, mobile development, and software testing. My projects span accessible learning apps, algorithm visualization, embedded systems, and data analysis.
