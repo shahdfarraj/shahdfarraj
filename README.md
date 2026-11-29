@@ -8,8 +8,8 @@ I'm a fourth-year student at Birzeit University interested in applied AI, mobile
 ### [Jamra — Burning Activity Calendar](https://github.com/AstroBytePS/jamra)
 An installable web app built by Astro Byte for the NASA Space Apps Challenge 2026. Jamra combines NASA FIRMS fire detections from MODIS and VIIRS into a calendar so users can explore historical burning activity and check recent hotspots across supported regions. [Try Jamra](https://astrobyteps.github.io/jamra/).
 
-### [Tamkeen — Accessible E-Learning App](https://github.com/Tamkeen-graduation-project/Tamkeen-mobile_app)
-A Flutter graduation project that helps learners browse courses, watch lessons, and take quizzes in an interface designed with accessibility in mind. The app includes adjustable typography and display options to support learners with different needs, including dyslexia and ADHD.
+### [Tamkeen — Accessible Exams for Blind Students](https://github.com/Tamkeen0/Tamkeen)
+A hackathon web app designed to help blind students take exams independently using keyboard navigation and audio support. Professors can upload exam PDFs, review the extracted questions, and publish exams. I worked on the document extraction engine, which turns uploaded PDFs into structured questions for professor review.
 
 ### [Micromouse — Chinatown 32](https://github.com/shahdfarraj/Chinatown-32-ENCS4380)
 An embedded systems course project for a robot that navigates a maze. The repository includes a C-based simulator, practice mazes for testing, and an ESP32 implementation for running the project on hardware.
